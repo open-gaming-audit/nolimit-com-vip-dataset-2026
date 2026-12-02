@@ -11,7 +11,7 @@ Updated: `2026-12-02`
 | #5 | **1xBet** | Global Geleneksel | 15 dk - 4 saat | **96.4%** | 3.6% Marj | Günlük Limitli Çoklu Yöntem | **82.5/100** |
 
 ## Reports
-- [Nolimit 2026 Resmi Teknik Altyapı, Güvenilirlik ve Klon Koruma Doğrulama Rehberi](./reports/nolimit-teknik-altyapi-lisans-ve-odeme-dogrulama.md)
+- [Nolimit (nolimit.com) Güvenilir mi? Fuego Mediatech Ltd. (ALSI-202602003-FI1) Bağımsız Çekim & TXID Denetimi](./reports/nolimit-teknik-altyapi-lisans-ve-odeme-dogrulama.md)
 - [2026 Orijinal Sağlayıcı RTP ve Oyun Sunucusu Şeffaflık Matrisi](./reports/sertifikali-slot-rtp-ve-saglayici-seffaflik-matrisi.md)
 - [2026 Yüksek Limitli VIP (High-Roller) Likidite ve Temsilci Altyapı Endeksi](./reports/yuksek-limitli-vip-oyuncu-altyapi-raporu-2026.md)
 - [2026 Süper Lig ve Şampiyonlar Ligi Oran Marjı (Bookmaker Margin) Araştırması](./reports/super-lig-sampiyonlar-ligi-oran-marji-analizi-2026.md)
